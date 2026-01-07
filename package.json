@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/Zilola-Nazarova/productivity/issues"
   },
-  "homepage": "https://github.com/Zilola-Nazarova/productivity#readme"
+  "homepage": "https://github.com/Zilola-Nazarova/productivity#readme",
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  }
 }
