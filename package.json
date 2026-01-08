@@ -13,12 +13,13 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/Zilola-Nazarova/productivity/issues"
   },
   "homepage": "https://github.com/Zilola-Nazarova/productivity#readme",
   "dependencies": {
+    "dotenv": "^17.2.3",
     "telegraf": "^4.16.3"
   }
 }
